@@ -1,1 +1,1 @@
-Welcome to the creepy.py wiki!
+Welcome to the creepy.py wiki! Navigate to the other wiki pages using the interactive sidebar on the right!

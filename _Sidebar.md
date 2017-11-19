@@ -1,0 +1,1 @@
+If you need help or want to contribute join the [discord server](https://discord.gg/hEPxEX6)
